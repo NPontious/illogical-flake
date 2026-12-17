@@ -3,11 +3,11 @@
     "dotfiles": {
       "flake": false,
       "locked": {
-        "lastModified": 1797540710,
-        "narHash": "sha256-KAD+98XVjTmsK9E6FdGyMmyqiOdQdtpMW9cj1OFoVNU=",
+        "lastModified": 1797542657,
+        "narHash": "sha256-W6RkvsWAP7I2EyatozhSSFuEnrNchxxHIjsSkIbhW3U=",
         "ref": "refs/heads/main",
-        "rev": "59c9b87244da33bb4ab48c4dbc6b9eccf7436a3e",
-        "revCount": 6445,
+        "rev": "d2bf112d86a8441e62110d6fd94c3725264f5115",
+        "revCount": 6446,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/npontious/dots-hyprland.git"
