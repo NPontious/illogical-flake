@@ -6,7 +6,10 @@ let
   cfg = config.programs.illogical-impulse;
 
   # Custom packages
-  customPkgs = import ../pkgs { inherit pkgs; };
+  customPkgs = import ../pkgs {
+    inherit pkgs;
+    inherit (inputs) dotfiles;
+  };
 
   # Python environment for quickshell wallpaper analysis
   pythonEnv = pkgs.python3.withPackages (ps: with ps; [
@@ -200,6 +203,9 @@ in
 
       # For quickshell key store
       libsecret
+
+      # Companion daemon for ii-tools phone/multi-host bridge
+      customPkgs.ii-link
     ] ++ lib.optionals cfg.dotfiles.fish.enable [
       fish
     ] ++ lib.optionals cfg.dotfiles.kitty.enable [
